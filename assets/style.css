@@ -1,4 +1,4 @@
-:root{--bg:#0e2f1e;--bg2:#143c28;--bg3:#092015;--ink:#edf5ef;--accent:#a3d65c;--extra:#ffd166;--line:rgba(237,245,239,.22);--head:'Franklin Gothic Medium', Impact, sans-serif;--body:Consolas, 'Lucida Console', monospace;--mono:Consolas, monospace;--radius:0px;--on-accent:#111}
+:root{--bg:#0e2f1e;--bg2:#143c28;--bg3:#092015;--ink:#edf5ef;--accent:#a3d65c;--extra:#ffd166;--line:rgba(237,245,239,.22);--head:'Franklin Gothic Medium', Impact, sans-serif;--body:Consolas, 'Lucida Console', monospace;--mono:Consolas, monospace;--radius:24px;--on-accent:#111}
 /* base: каркас, типографика, компоненты */
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -41,6 +41,14 @@ section.block:nth-of-type(even){background:var(--bg2)}
 .factlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .factlist li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
 .factlist b{font-family:var(--mono);font-weight:400;font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.65}
+.review-card{display:grid;grid-template-columns:1fr auto 1.3fr;gap:28px;align-items:center;padding:30px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2)}
+.review-card h2{margin:0;font-size:clamp(28px,4vw,48px)}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.65;margin:0 0 8px}
+.review-score strong{font-family:var(--head);font-size:clamp(48px,7vw,82px);line-height:.85;color:var(--accent)}
+.review-score span{opacity:.6;font-family:var(--mono)}
+.review-copy p{margin:0 0 14px;opacity:.75}
+.review-copy .btn{font-size:12px;padding:10px 14px}
+@media(max-width:760px){.review-card{grid-template-columns:1fr 1fr;gap:18px;padding:22px}.review-copy{grid-column:1/-1}}
 
 /* base2: услуги, галерея */
 .svc{list-style:none;margin:0;padding:0}
